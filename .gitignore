@@ -1,0 +1,13 @@
+*.envlib/
+share/
+Scripts/
+include/
+pyvenv.cfg
+StoredEmbeddings/
+chroma_db_store/
+chroma.sqlite3
+__pycache__/
+*.sqlite3
+torch
+Lib/site-packages/torch/lib/torch_cpu.dll/
+Lib/site-packages/torch/lib/dnnl.lib
